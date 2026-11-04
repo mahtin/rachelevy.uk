@@ -73,6 +73,8 @@ ol > li {
    <small class="subtitle">Holocaust Memorial Day Trust 7 June 2019</small>
 1. ["Auschwitz survivor Rachel Levy awarded British Empire Medal"](https://www.jewishnews.co.uk/auschwitz-survivor-rachel-levy-awarded-british-empire-medal/)
    <small class="subtitle">Jewish News 28 November 2019</small>
+1. ["Remembering Auschwitz 75 years after liberation"](https://www.channel4.com/news/remembering-auschwitz-75-years-after-liberation)
+   <small class="subtitle">Channel 4 News 27 January 2020</small>
 1. ["Lewisham Borough Council Holocaust Memorial Day Event"](https://catfordsynagogue.org.uk/sermons/lewisham-borough-council-holocaust-memorial-day-event/)
    <small class="subtitle">Catford And Bromley United Synagogue</small>
 1. ["Holocaust Memorial Day 2021"](https://lewisham.gov.uk/articles/news/holocaust-memorial-day-2021)
