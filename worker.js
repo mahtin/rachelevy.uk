@@ -1,12 +1,13 @@
 export default {
   async fetch(request, env) {
+    // THIS IS ALL REPLACED BY Cloudflare rediect rules.
     // let's make all the domains move to one place...
     // const url = new URL(request.url);
     // switch (url.hostname) {
     //   case 'ruzena.uk':
     //   case 'ruzena.co.uk':
-    //   case 'rachellevy.uk':
-    //     url.hostname = 'rachellevy.org.uk';
+    //   case 'rachellevy.org.uk':
+    //     url.hostname = 'rachellevy.uk';
     //     return Response.redirect(url.toString(), 302);
     // }
 
