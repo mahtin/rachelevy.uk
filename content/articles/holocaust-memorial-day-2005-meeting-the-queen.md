@@ -1,7 +1,7 @@
 Title: Holocaust Memorial Day 2005
 Subtitle: and being formally presented to the Queen
 Date: 2005-01-27
-Modified: 2026-06-26
+Modified: 2026-11-30
 Tags: Queen Elizabeth II, Holocaust Memorial Day
 Category: blog
 Authors: Rachel Levy
@@ -21,7 +21,7 @@ January 27 is the UK's Holocaust Memorial Day and in 2005 it marked the 60th Ann
 This video was recorded in the USA from the former MSNBC news channel. This was originally an ITV news piece from the UK.
 It covers all the activies going on that day, both in Kraków Poland and London UK.
 
-<iframe width="100%" height="438" src="https://www.youtube.com/embed/Qhq_CiHeaOA" frameborder="0" fs="0"></iframe>
+<iframe width="100%" height="438" src="https://www.youtube.com/embed/-FvLlYEZNZk" frameborder="0" fs="0"></iframe>
 
 Back in London, the Catford and Bromley Synagogue newsletter (written by Joan Goldberg) soon afwards wrote:
 
