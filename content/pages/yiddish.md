@@ -1,12 +1,13 @@
 Title: Yiddish
-Modified: 2026-12-07
+Modified: 2026-12-08
 Status: hidden
 
 [TOC]
 
+Yiddish is one of the great cultural languages of the Jewish people.
+
 ## A language of a lost world that still lives
 
-Yiddish is one of the great cultural languages of the Jewish people.
 For more than a thousand years it was spoken by Ashkenazi Jews across Central and Eastern Europe,
 developing into a rich language of family life, literature, humour, religion, music and everyday conversation.
 Although rooted in medieval German, Yiddish also contains significant Hebrew, Aramaic and Slavic influences,
@@ -14,7 +15,7 @@ giving it a unique character that reflects centuries of Jewish life across Europ
 
 >	My father created very strict rules in our house. Yiddish was our mother tongue and we weren't allowed to speak any other languages at home.
 
-For survivors such as myself, the language is far more than a means of communication.
+For survivors, such as myself, the language is far more than a means of communication.
 It represents family, childhood memories, community, and a world that was largely destroyed during the Holocaust.
 As I have explained the title of my memoir refers to "the language of my childhood and the dreams that still connect me to my lost family and community."
 
@@ -24,7 +25,8 @@ particularly Poland, Lithuania, Ukraine, Hungary, Romania, Slovakia, and the Car
 ## Eastern European Yiddish vs. New York Yiddish
 
 Many people today encounter Yiddish through New York Jewish culture, films, television, or English-language expressions such as *schlep*, *chutzpah*, and *kvetch*.
-While these words originate in Yiddish, modern "New York Yiddish" represents only a small portion of the traditional language.
+While these words originate in Yiddish, modern *New York Yiddish* represents only a small portion of the traditional language; however,
+it’s a form of Yiddish that’s still spoken by the ultra-orthodox (i.e. *hassidic*) communities in New York, London, Antwerp, and of course Israel.
 
 ### Eastern European Yiddish
 * Used as a complete daily language for family, business, religion, and culture.
@@ -106,8 +108,9 @@ Here are the Yiddish words I've used on this website:
 
 * [Memoir: I Still Dream In Yiddish](/blog/memoir-i-still-dream-in-yiddish) - *essen* - Food. After liberation, "*All we wanted was essen, food.*".
 * [My only family photo](/blog/my-only-family-photo) - *shtetl* - A small Jewish town or village. I describe Bhutz as a "*shtetl*".
-* [Return to Bhutz (2013)](/blog/bhutz) - *Yahrzeit* - Memorial candle marking the anniversary of a death. and *Kaddish* - Traditional Jewish memorial prayer.
 * [Rachel Levy returns to her village of Bhutz, Ukraine (May 2013)](/blog/rachel-levy-returns-to-her-village-of-bhutz-ukraine-may-2013) - *Unter*, *Mittel*, *Ober* - Lower, Middle, Upper - as in place names like Lower Apsha, Middle Apsha, Upper Apsha.
+* [Return to Bhutz (2013)](/blog/bhutz) - *Yahrzeit* - Memorial candle marking the anniversary of a death. and *Kaddish* - Traditional Jewish memorial prayer.
+* [Steinmetzon](/blog/steinmetzon) - *Kinder loyfn avek* - Children, run away.
 
 There is a full Yiddish glossery at the back of the [book](/blog/memoir-i-still-dream-in-yiddish)
 
@@ -118,5 +121,5 @@ The language preserves memories of village life, religious traditions, humour, s
 As my memoir reminds all of us, Yiddish is not simply a historical language.
 It remains a language of memory, identity, and remembrance.
 
-The fact that I still dreams in Yiddish reflects how deeply the language remains woven into my earliest experiences and family history.
+I still dreams in Yiddish, my book title, reflects how deeply the language remains woven into my earliest experiences and family history.
 
