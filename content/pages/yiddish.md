@@ -1,6 +1,8 @@
 Title: Yiddish
-Modified: 2026-12-08
-Status: hidden
+Slug: yiddish
+Subtitle: - an introduction
+Modified: 2026-12-12
+Status: published
 
 [TOC]
 
@@ -26,7 +28,7 @@ particularly Poland, Lithuania, Ukraine, Hungary, Romania, Slovakia, and the Car
 
 Many people today encounter Yiddish through New York Jewish culture, films, television, or English-language expressions such as *schlep*, *chutzpah*, and *kvetch*.
 While these words originate in Yiddish, modern *New York Yiddish* represents only a small portion of the traditional language; however,
-it’s a form of Yiddish that’s still spoken by the ultra-orthodox (i.e. *hassidic*) communities in New York, London, Antwerp, and of course Israel.
+it’s a form of Yiddish that’s still spoken by the ultra-orthodox Hassidic communities in New York, London, Antwerp, and of course Israel.
 
 ### Eastern European Yiddish
 * Used as a complete daily language for family, business, religion, and culture.
