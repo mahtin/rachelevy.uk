@@ -1,7 +1,7 @@
 Title: National Library of Israel
 Subtitle: has my book
 Date: 2026-12-02
-Modified: 2026-12-03
+Modified: 2026-12-14
 Tags: book, memoir, Rachel's Story, Israel
 Category: blog
 Slug: national-library-of-israel
@@ -17,7 +17,7 @@ I am honoured that my [memoir](/blog/memoir-i-still-dream-in-yiddish), I Still D
 has been added to the collection of the [National Library of Israel](https://www.nli.org.il/en) as part of The Fed's [My Voice](https://myvoice.org.uk/) Project.
 
 The book tells the story of the world and familiy I lost, surviving the Holocaust, and the life I rebuilt afterwards in London.
-Its title comes from the fact that Yiddish, the language of my childhood, has never left me.
+Its title comes from the fact that [Yiddish](/yiddish), the language of my childhood, has never left me.
 After all these years, I still dream in Yiddish.
 
 Knowing that my story now has a permanent home in Jerusalem is deeply meaningful.

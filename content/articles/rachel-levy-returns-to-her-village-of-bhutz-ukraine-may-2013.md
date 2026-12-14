@@ -1,7 +1,7 @@
 Title: Rachel Levy returns to her village of Bhutz, Ukraine (May 2013)
 Subtitle: written by my daugher Shelley Levy
 Date: 2013-05-11
-Modified: 2026-06-26
+Modified: 2026-12-14
 Tags: bhutz, family, Shelley Levy
 Category: story
 Authors: Shelley Levy
@@ -28,7 +28,7 @@ finding my mother he refused to take her back to Bhutz to spare her the same sho
 no longer theirs. Later it was rumoured that the village had flooded and no longer existed.
 
 Rabbi Daniels and I tried to find the village of Bhutz using the very few clues I had. From my mother’s
-verbal accounts it was within walking distance of the small town known in Yiddish as Unter (Lower)
+verbal accounts it was within walking distance of the small town known in [Yiddish](/yiddish) as Unter (Lower)
 Apsha. There was also a Mittel (Middle) and Ober (Higher) Apsha not too far away and with the limited
 internet resources available to us in 2004 we discovered, from what amounted to no more than hearsay,
 that Bhutz would be roughly located within this 9km triangle and was no longer Czech but in Ukraine.

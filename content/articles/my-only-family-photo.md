@@ -1,7 +1,7 @@
 Title: My only family photo
 Subtitle: - the Slomovic family 1941
 Date: 1941-01-01
-Modified: 2026-06-26
+Modified: 2026-12-14
 Tags: Slomovic, family, Bhutz, Carpathian Mountains, Czechoslovakia, The Boys
 Category: blog
 Authors: Rachel Levy
@@ -10,7 +10,7 @@ Status: published
 
 ![Slomovic Family Photo (1944)](/images/slomovic-family-photo-1941.jpg)
 
-This photo was taken in the village (or *shtetl* in Yiddish) of Bhutz in the Carpathian Mountains in what was Czechoslovakia.
+This photo was taken in the village (or *shtetl* in [Yiddish](/yiddish)) of Bhutz in the Carpathian Mountains in what was Czechoslovakia.
 
 This is the only picture I have of my family.
 

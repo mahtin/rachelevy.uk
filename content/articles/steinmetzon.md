@@ -1,7 +1,7 @@
 Title: Steinmetzon
 Subtitle: my Israeli Steinmetz family
 Date: 2014-05-10
-Modified: 2026-06-29
+Modified: 2026-12-14
 Tags: family, Czechoslovakia, Israel, Steinmetz, Roman Vishniac, Ukraine
 Category: blog
 Authors: Rachel Levy
@@ -50,7 +50,7 @@ I wrote in my book:
 >	They did what they were told inside the home but outside, it was a different story.
 >	Although he was religious, my grandfather Ezra was aware of what was going on and had an eye for the future.
 >	He wanted his children to go to the then British Mandate of Palestine, which later became Israel.
->	As trouble approached, he would constantly say in Yiddish, "*Kinder loyfn avek*" which meant, "*Children, run away*."
+>	As trouble approached, he would constantly say in [Yiddish](/yiddish), "*Kinder loyfn avek*" which meant, "*Children, run away*."
 >	My father wasn't so forward thinking.
 
 ## Steinmetz in Israel
